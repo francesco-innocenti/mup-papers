@@ -2,10 +2,9 @@
 
 ![status](https://img.shields.io/badge/status-active-green)
 
-μP is an influential, theoretically grounded prescription for how to scale 
-various neural network architectures such that the layer activations (and other 
-quantities such as the learning rate) remain stable during training (neither 
-shrink nor explode) with the model size (i.e. width and depth).
+μP is an influential theoretical framework for determining how to scale model 
+hyperparameters such that training remains stable and effective at larger 
+scale, such as width or depth.
 
 
 ## Overview
