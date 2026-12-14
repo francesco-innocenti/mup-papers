@@ -52,6 +52,7 @@ scale, such as width or depth.
 * [Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales](https://arxiv.org/abs/2512.05620)
 * [On the Width Scaling of Neural Optimizers Under Matrix Operator Norms I: Row/Column Normalization and Hyperparameter Transfer](https://arxiv.org/abs/2603.09952)
 * [Rethinking Language Model Scaling under Transferable Hypersphere Optimization](https://arxiv.org/abs/2603.28743)
+* [Practical Efficiency of Muon for Pretraining](https://arxiv.org/abs/2505.02222)
 
 
 ## Other architectures
