@@ -70,6 +70,7 @@ scale, such as width or depth.
 * [Hyperparameter Transfer in Graph Neural Networks](https://arxiv.org/abs/2607.05017)
 * [Maximal Update Parametrization and Zero-Shot Hyperparameter Transfer for Fourier Neural Operators](https://openreview.net/forum?id=fHt4Nau7FW)
 * [ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer](https://arxiv.org/abs/2610.15124)
+* [Learning Rate Transfer for Hybrid Transformer-SSM Architectures](https://arxiv.org/abs/2610.01172)
 
 
 ### Mixture of experts
