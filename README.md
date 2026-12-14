@@ -11,12 +11,13 @@ shrink nor explode) with the model size (i.e. width and depth).
 ## Overview
 * [Key papers](#key-papers-width-only-μp)
 * [Depth extensions](#depth-extensions)
-* [Understanding hyperparameter transfer](#understanding-hyperparameter-transfer)
 * [Spectral perspective](#spectral-perspective)
 * [Other optimisers](#other-optimisers)
 * [Other architectures](#other-architectures)
-* [Mixture of Experts](#moes)
+    * [Mixture of experts](#mixture-of-experts)
+    * [Recurrent models](#recurrent-models)
 * [On weight decay](#on-weight-decay)
+* [Understanding hyperparameter transfer](#understanding-hyperparameter-transfer)
 * [Miscellaneous](#miscellaneous)
 * [Further resources](#further-resources)
 
@@ -37,16 +38,6 @@ shrink nor explode) with the model size (i.e. width and depth).
 * [Sliding Networks: A Family of Residual Structures Preserving Feature Learning and Feature Diversity](https://arxiv.org/abs/2610.33840)
 
 
-## Understanding hyperparameter transfer
-* [Super Consistency of Neural Network Landscapes and Learning Rate Transfer](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ba1d33849b963efc6b5d3082ad68f480-Abstract-Conference.html): investigates the phenomenon of learning rate transfer from an optimisation perspective, showing that under μP and its depth extension (but not the NTK), certain quantities including the largest eigenvalue of the loss Hessian (aka sharpness) remain consistent across different model scales (i.e. widths and depths). Comprehensive experiments with ResNets, ViTs and GPT-2.
-* [On the Provable Separation of Scales in Maximal Update Parameterization](https://openreview.net/forum?id=csB1njlpjM)
-* [A Proof of Learning Rate Transfer under μP](https://arxiv.org/abs/2511.01734)
-* [Understanding the Mechanisms of Fast Hyperparameter Transfer](https://openreview.net/forum?id=Q7mLKxQ8qk)
-* [Optimal learning rate scaling depends on data in deep scalar linear networks](https://openreview.net/forum?id=ij3ZS20xMS)
-* [Quantifying Hyperparameter Transfer and the Importance of Embedding Layer Learning Rate](https://arxiv.org/abs/2605.21486)
-* [Fast Learning Rate Transfer for Gradient Descent in Sketched Linear Regression](https://openreview.net/forum?id=WMHm9bkItE)
-
-
 ## Spectral perspective
 * [A Spectral Condition for Feature Learning](https://arxiv.org/abs/2310.17813): shows an interesting equivalence between μP and a certain scaling of the spectral norm of weight matrices and their updates. This partly inspired the [Muon optimiser](https://jeremybernste.in/writing/deriving-muon).
 * [Extending μP: Spectral Conditions for Feature Learning Across Optimizers](https://openreview.net/forum?id=TfJ67nPJl2)
@@ -61,23 +52,6 @@ shrink nor explode) with the model size (i.e. width and depth).
 * [Learning Rate Scaling across LoRA Ranks and Transfer to Full Finetuning](https://www.arxiv.org/abs/2602.06204)
 * [Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales](https://arxiv.org/abs/2512.05620)
 * [On the Width Scaling of Neural Optimizers Under Matrix Operator Norms I: Row/Column Normalization and Hyperparameter Transfer](https://arxiv.org/abs/2603.09952)
-
-
-## Recurrent models
-* [On Feature Learning in Structured State Space Models](https://openreview.net/forum?id=aQv5AbN1wF)
-* [Local Loss Optimization in the Infinite Width: Stable Parameterization of Predictive Coding Networks and Target Propagation](https://arxiv.org/abs/2411.02001)
-* [On the Infinite Width and Depth Limits of Predictive Coding Networks](https://arxiv.org/abs/2602.07697)
-* [Hyperparameter Transfer for Dense Associative Memories](https://arxiv.org/abs/2605.10164)
-* [Unlocking Feature Learning in Gated Delta Networks at Scale](https://arxiv.org/abs/2606.04048)
-* [DeepLoop: Depth Scaling for Looped Transformers](https://arxiv.org/abs/2607.13491?utm_source=chatgpt.com)
-* [Loop-μP: Residual Scaling and Hyperparameter Transfer in Looped Transformers](https://arxiv.org/abs/2606.18524?utm_source=chatgpt.com)
-
-
-## Mixture of Experts (MoEs)
-* [μ-Parametrization for Mixture of Experts](https://arxiv.org/abs/2508.09752)
-* [Hyperparameter Transfer with Mixture-of-Experts Layers](https://arxiv.org/abs/2601.20205)
-* [How to Scale Mixture-of-Experts: From muP to the Maximally Scale-Stable Parameterization](https://arxiv.org/abs/2605.14200)
-* [Why Routers Freeze: Infinite Width Learning Dynamics for Mixture of Experts](https://openreview.net/forum?id=AhwB471ARJ&referrer=%5Bthe%20profile%20of%20Volkan%20Cevher%5D(%2Fprofile%3Fid%3D~Volkan_Cevher1))
 
 
 ## Other architectures
@@ -99,6 +73,23 @@ shrink nor explode) with the model size (i.e. width and depth).
 * [ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer](https://arxiv.org/abs/2610.15124)
 
 
+### Mixture of experts
+* [μ-Parametrization for Mixture of Experts](https://arxiv.org/abs/2508.09752)
+* [Hyperparameter Transfer with Mixture-of-Experts Layers](https://arxiv.org/abs/2601.20205)
+* [How to Scale Mixture-of-Experts: From muP to the Maximally Scale-Stable Parameterization](https://arxiv.org/abs/2605.14200)
+* [Why Routers Freeze: Infinite Width Learning Dynamics for Mixture of Experts](https://openreview.net/forum?id=AhwB471ARJ&referrer=%5Bthe%20profile%20of%20Volkan%20Cevher%5D(%2Fprofile%3Fid%3D~Volkan_Cevher1))
+
+
+### Recurrent models
+* [On Feature Learning in Structured State Space Models](https://openreview.net/forum?id=aQv5AbN1wF)
+* [Local Loss Optimization in the Infinite Width: Stable Parameterization of Predictive Coding Networks and Target Propagation](https://arxiv.org/abs/2411.02001)
+* [On the Infinite Width and Depth Limits of Predictive Coding Networks](https://arxiv.org/abs/2602.07697)
+* [Hyperparameter Transfer for Dense Associative Memories](https://arxiv.org/abs/2605.10164)
+* [Unlocking Feature Learning in Gated Delta Networks at Scale](https://arxiv.org/abs/2606.04048)
+* [DeepLoop: Depth Scaling for Looped Transformers](https://arxiv.org/abs/2607.13491?utm_source=chatgpt.com)
+* [Loop-μP: Residual Scaling and Hyperparameter Transfer in Looped Transformers](https://arxiv.org/abs/2606.18524?utm_source=chatgpt.com)
+
+
 ## On weight decay
 The role of weight decay with respect to depth-transfer is discussed in the 
 [CompleteP work](https://arxiv.org/abs/2505.01618) (Dey et al., 2025).
@@ -106,6 +97,16 @@ The role of weight decay with respect to depth-transfer is discussed in the
 * [Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training](https://arxiv.org/abs/2505.13738)
 * [Weight Decay may matter more than muP for Learning Rate Transfer in Practice](https://arxiv.org/abs/2510.19093)
 * [Robust Layerwise Scaling Rules by Proper Weight Decay Tuning](https://arxiv.org/abs/2510.15262)
+
+
+## Understanding hyperparameter transfer
+* [Super Consistency of Neural Network Landscapes and Learning Rate Transfer](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ba1d33849b963efc6b5d3082ad68f480-Abstract-Conference.html): investigates the phenomenon of learning rate transfer from an optimisation perspective, showing that under μP and its depth extension (but not the NTK), certain quantities including the largest eigenvalue of the loss Hessian (aka sharpness) remain consistent across different model scales (i.e. widths and depths). Comprehensive experiments with ResNets, ViTs and GPT-2.
+* [On the Provable Separation of Scales in Maximal Update Parameterization](https://openreview.net/forum?id=csB1njlpjM)
+* [A Proof of Learning Rate Transfer under μP](https://arxiv.org/abs/2511.01734)
+* [Understanding the Mechanisms of Fast Hyperparameter Transfer](https://openreview.net/forum?id=Q7mLKxQ8qk)
+* [Optimal learning rate scaling depends on data in deep scalar linear networks](https://openreview.net/forum?id=ij3ZS20xMS)
+* [Quantifying Hyperparameter Transfer and the Importance of Embedding Layer Learning Rate](https://arxiv.org/abs/2605.21486)
+* [Fast Learning Rate Transfer for Gradient Descent in Sketched Linear Regression](https://openreview.net/forum?id=WMHm9bkItE)
 
 
 ## Miscellaneous
