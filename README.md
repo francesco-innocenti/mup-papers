@@ -17,6 +17,7 @@ scale, such as width or depth.
     * [Recurrent models](#recurrent-models)
 * [On weight decay](#on-weight-decay)
 * [Understanding hyperparameter transfer](#understanding-hyperparameter-transfer)
+* [Alternative approaches to hyperparameter transfer](#alternative-approaches-to-hyperparameter-transfer)
 * [Miscellaneous](#miscellaneous)
 * [Further resources](#further-resources)
 
@@ -113,10 +114,14 @@ The role of weight decay with respect to depth-transfer is discussed in the
 * [Fast Learning Rate Transfer for Gradient Descent in Sketched Linear Regression](https://openreview.net/forum?id=WMHm9bkItE)
 
 
+## Alternative approaches to hyperparameter transfer
+* [Function-Space Learning Rates](https://arxiv.org/abs/2502.17405): impressive paper developing an efficient method (requiring only a few extra backward passes) to measure the change in the network function induced by parameter updates to achieve hyperparameter transfer across width, depth and even LoRA rank for many architectures including transformers. The empirical nature of this approach has the advantage, over μP, of not needing to derive scalings on a case-by-case basis.
+* [Adaptive Hyper-parameter Transfer for Adaptive Step Sizes](https://arxiv.org/abs/2612.14838)
+
+
 ## Miscellaneous
 * [Lecture Notes on Infinite-Width Limits of Neural Networks](https://mlschool.princeton.edu/sites/g/files/toruqf5946/files/documents/Princeton___Lecture_Notes_0.pdf): these notes (see especially Section 4) provide a detailed and pedagogical derivation of (width-only) μP for MLPs.
 * [Feature-Learning Networks Are Consistent Across Widths At Realistic Scales](https://proceedings.neurips.cc/paper_files/paper/2023/hash/03600ae6c3392fd65ad7c3a90c6f7ce8-Abstract-Conference.html): empirically shows that the behaviour of finite-width networks is remarkably consistent across model widths used in practice, validating μP. See the next paper for a similar study also considering depth.
-* [Function-Space Learning Rates](https://arxiv.org/abs/2502.17405): impressive paper developing an efficient method (requiring only a few extra backward passes) to measure the change in the network function induced by parameter updates to achieve hyperparameter transfer across width, depth and even LoRA rank for many architectures including transformers. The empirical nature of this approach has the advantage, over μP, of not needing to derive scalings on a case-by-case basis.
 * [The Optimization Landscape of SGD Across the Feature Learning Strength](https://arxiv.org/abs/2410.04642)
 * [Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization](https://arxiv.org/abs/2602.00827)
 * [Scaling Exponents Across Parameterizations and Optimizers](https://arxiv.org/abs/2407.05872)
